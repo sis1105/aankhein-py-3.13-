@@ -1,4 +1,3 @@
-
 # 🎵 AANKHEIN – Music Project
 
 A simple Python-based music player project that plays a gentle instrumental music loop using Pygame.
